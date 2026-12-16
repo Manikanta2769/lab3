@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="styles2.css">
+        <title>Sample HTML Page</title>
+        <style>
+            p{
+                color:blue;
+            }
+            #main-container{
+                padding:20px;
+                background-color: blanchedalmond;
+            }
+            ul,ol{
+                color:red;
+                border-left:1px solid;
+                padding:2px
+            }
+            a[href*="http"]{
+                color:red;
+                text-decoration:underline;
+            }
+            button:hover{
+                background-color: green;
+                color:white;
+                cursor:pointer;
+            }
+            p::first-letter{
+                font-size:2em;
+                font-weight:bold;
+                color:red;
+            }
+            li:nth-child(even){
+                background-color:aqua;
+            }
+            h2::before{
+                content: "";
+                display: inline-block;
+                width: 20px;
+                height: 20px;
+                background-image: url("Screenshot 2026-12-16 101323.png");
+                background-size: contain;
+                background-repeat: no-repeat;
+                margin-right: 0.5em;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div id="main-container">
+            <h1>Welcome to My Web Page</h1>
+            <p>This is an introductory paragraph inside a div with a unique ID.</p>
+
+            <h2>Key Features</h2>
+            <p>HTML allows you to organize content cleanly using different elements:</p>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Headings for titles and subtitles</li>
+                <li>Paragraphs for blocks of text</li>
+                <li>Lists for grouped items</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Create the HTML structure</li>
+                <li>Add your content</li>
+                <li>Open the file in a web browser</li>
+            </ol>
+        </div>
+        <a href="https://www.w3schools.com/html/">w3schools</a>
+        <button>Hover over me!</button>
+    </body>
+</html>
